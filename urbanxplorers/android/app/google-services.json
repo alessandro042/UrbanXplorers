@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1041723988752",
+    "project_id": "urban-final-v1",
+    "storage_bucket": "urban-final-v1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1041723988752:android:938ec0a768211009ed2395",
+        "android_client_info": {
+          "package_name": "com.example.urbanxplorers"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn1l5nPfUlb4vDPKzce2642tD3NppOe6s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
